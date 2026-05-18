@@ -12,3 +12,7 @@ RoxygenNote: 8.0.0
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
+Imports: 
+    stringr
+URL: https://github.com/CameronAn03/regexcite
+BugReports: https://github.com/CameronAn03/regexcite/issues
