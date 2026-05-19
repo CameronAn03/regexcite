@@ -1,4 +1,4 @@
-#' Split a string
+#' Split a string on commas
 #'
 #' @param string A character vector with, at most, one element.
 #' @inheritParams stringr::str_split
@@ -8,15 +8,14 @@
 #'
 #' @examples
 #' x <- "alfa,bravo,charlie,delta"
-#' str_split_comma(x, pattern = ",")
-#' str_split_comma(x, pattern = ",", n = 2)
+#' str_split_comma(x)
 #'
-#' y <- "192.168.0.1"
-#' str_split_comma(y, pattern = stringr::fixed("."))
-str_split_comma <- function(string, pattern, n = Inf) {
+#' y <- "192,168,0,1"
+#' str_split_comma(y)
+str_split_comma <- function(string) {
   stopifnot(is.character(string), length(string) <= 1)
   if (length(string) == 1) {
-    stringr::str_split(string = string, pattern = pattern, n = n)[[1]]
+    stringr::str_split(string = string, pattern = ",")[[1]]
   } else {
     character()
   }
